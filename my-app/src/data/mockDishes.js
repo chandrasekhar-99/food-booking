@@ -714,7 +714,6 @@ export const dishes = [
     ]
   },
 
-  // 🔥 Newly added 8 dishes
   {
     "id": 9,
     "name": "Paneer Tikka",

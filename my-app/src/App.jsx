@@ -76,13 +76,13 @@ function App() {
       )}
     
 
-    <footer className="sticky bottom-0 bg-white shadow-md border-t p-4 flex justify-between items-center">
+    <footer className="sticky w-full bottom-0 bg-white shadow-md border-t p-4 flex flex-col ">
       <span className="font-medium text-gray-700">
         Total Dishes Added: {selectedDishes.length}
       </span>
       <button
         onClick={() => alert("Proceed to purchase!")} // replace with navigation later
-        className="bg-blue-500 text-white px-4 py-2 rounded-lg font-semibold hover:bg-blue-600"
+        className="bg-blue-500 text-white px-4 py-2 rounded-lg font-semibold hover:bg-blue-600 mt-4"
       >
         Continue
       </button>
